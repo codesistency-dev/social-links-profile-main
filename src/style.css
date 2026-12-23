@@ -82,7 +82,9 @@ main {
   transition: color 0.2s ease;
 }
 
-.user-card__link:hover {
+.user-card__link:hover,
+.user-card__link:focus-visible {
   background-color: var(--green);
   color: var(--grey-800);
+  outline: 2px solid white;
 }
