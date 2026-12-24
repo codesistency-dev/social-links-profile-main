@@ -46,7 +46,7 @@ main {
   color: var(--white);
   font-size: 0.875rem;
   text-align: center;
-  width: min(384px, calc(100% - 3rem));
+  width: min(24rem, calc(100% - 48px));
 }
 
 .user__card-avatar {
